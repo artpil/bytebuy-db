@@ -1,0 +1,28 @@
+{
+  "name": "bytebuy-server",
+  "version": "1.0.0",
+  "description": "ByteBuy Express Backend with PostgreSQL",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node seed.js",
+    "sync": "node -e \"require('./services/feedSync').syncAllFeeds()\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.18.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "fast-xml-parser": "^5.3.4",
+    "pg": "^8.16.0",
+    "sax": "^1.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

@@ -1,0 +1,22 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /ecnal/myprj/bytebuy-db/api/
+
+    # Route products
+    RewriteRule ^products/?$ products.php [QSA,L]
+    RewriteRule ^products/([^/]+)/?$ products.php?id=$1 [QSA,L]
+
+    # Route shops
+    RewriteRule ^shops/?$ shops.php [QSA,L]
+
+    # Route articles
+    RewriteRule ^articles/?$ articles.php [QSA,L]
+    RewriteRule ^articles/([^/]+)/?$ articles.php?slug=$1 [QSA,L]
+
+    # Route sync-feeds & init
+    RewriteRule ^sync-feeds/?$ sync.php [QSA,L]
+    RewriteRule ^init/?$ init.php [QSA,L]
+
+    # Route sitemap
+    RewriteRule ^sitemap\.xml$ sitemap.php [QSA,L]
+</IfModule>

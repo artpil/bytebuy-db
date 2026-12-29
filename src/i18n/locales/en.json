@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "blog": "Blog",
+    "about": "About",
+    "contacts": "Contacts",
+    "allStores": "All Stores",
+    "menu": "Menu"
+  },
+  "search": {
+    "placeholder": "Search for a product, brand, or category…",
+    "button": "Search"
+  },
+  "flash-sale": {
+    "title": "ByteBuy of the day"
+  },
+  "categories": {
+    "title": "Categories",
+    "allCategories": "All Categories →"
+  },
+  "product": {
+    "buy": "Buy",
+    "buyAt": "Buy at {store} →",
+    "share": "Share product",
+    "shareSection": "Share this section",
+    "notFound": "Product not found",
+    "discount": "off",
+    "loading": "Loading...",
+    "description": "Description",
+    "outOfStockBadge": "Out of stock",
+    "outOfStockTitle": "Product temporarily out of stock",
+    "outOfStockDesc": "This item is currently unavailable from seller. Check out similar deals below:",
+    "similarProducts": "Similar Products"
+  },
+  "section": {
+    "showAll": "Show all →",
+    "share": "Share this selection"
+  },
+  "catalog": {
+    "title": "Product Catalog",
+    "allShops": "All Stores",
+    "allCategories": "All Categories",
+    "allSubcategories": "All Subcategories",
+    "shop": "Store:",
+    "subcategory": "Subcategory:",
+    "sorting": "Sort by:",
+    "sortNewest": "Newest first",
+    "sortDiscount": "🔥 Highest discount",
+    "sortPriceAsc": "💰 Price: Low to High",
+    "sortPriceDesc": "💎 Price: High to Low",
+    "price": "Price ($):",
+    "priceFrom": "Min",
+    "priceTo": "Max",
+    "itemsCount": "{count} products",
+    "resetFilters": "Reset filters",
+    "searchResult": "Search results for: \"{query}\"",
+    "categoryTitle": "Category: {category}",
+    "loading": "Loading products…",
+    "empty": "No products found",
+    "loadError": "Failed to load: {shops}"
+  },
+  "macroGroups": {
+    "all": "All Categories",
+    "electronics": "📱 Electronics",
+    "home": "🏠 Home & Kitchen",
+    "beauty": "🪥 Beauty & Oral Care",
+    "sports": "🚴 Sports & Outdoors",
+    "apparel": "👗 Clothing & Shoes",
+    "tools": "🛠 Tools & 3D Printers",
+    "auto_toys": "🚗 Auto & Toys"
+  },
+  "brands": {
+    "title": "Popular brands"
+  }
+}

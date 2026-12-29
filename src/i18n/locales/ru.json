@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Главная",
+    "catalog": "Каталог",
+    "blog": "Блог",
+    "about": "О нас",
+    "contacts": "Контакты",
+    "allStores": "Все магазины",
+    "menu": "Меню"
+  },
+  "search": {
+    "placeholder": "Найти товар, бренд или категорию…",
+    "button": "Найти"
+  },
+  "flash-sale": {
+    "title": "ByteBuy дня"
+  },
+  "categories": {
+    "title": "Категории",
+    "allCategories": "Все категории →"
+  },
+  "product": {
+    "buy": "Купить",
+    "buyAt": "Купить в {store} →",
+    "share": "Поделиться товаром",
+    "shareSection": "Поделиться разделом",
+    "notFound": "Товар не найден",
+    "discount": "скидка",
+    "loading": "Загрузка...",
+    "description": "Описание",
+    "outOfStockBadge": "Временно нет в наличии",
+    "outOfStockTitle": "Товар временно распродан",
+    "outOfStockDesc": "Этот товар временно отсутствует у продавца. Посмотрите аналогичные предложения ниже:",
+    "similarProducts": "Похожие товары"
+  },
+  "section": {
+    "showAll": "Показать всё →",
+    "share": "Поделиться подборкой"
+  },
+  "catalog": {
+    "title": "Каталог товаров",
+    "allShops": "Все магазины",
+    "allCategories": "Все категории",
+    "allSubcategories": "Все подкатегории",
+    "shop": "Магазин:",
+    "subcategory": "Подкатегория:",
+    "sorting": "Сортировка:",
+    "sortNewest": "Сначала новые",
+    "sortDiscount": "🔥 Максимальная скидка",
+    "sortPriceAsc": "💰 Сначала дешевле",
+    "sortPriceDesc": "💎 Сначала дороже",
+    "price": "Цена ($):",
+    "priceFrom": "От",
+    "priceTo": "До",
+    "itemsCount": "{count} товаров",
+    "resetFilters": "Сбросить фильтры",
+    "searchResult": "Результаты поиска по запросу: \"{query}\"",
+    "categoryTitle": "Категория: {category}",
+    "loading": "Загрузка товаров…",
+    "empty": "Товаров не найдено",
+    "loadError": "Не удалось загрузить: {shops}"
+  },
+  "macroGroups": {
+    "all": "Все категории",
+    "electronics": "📱 Электроника",
+    "home": "🏠 Дом & Кухня",
+    "beauty": "🪥 Красота & Здоровье",
+    "sports": "🚴 Спорт & Отдых",
+    "apparel": "👗 Одежда & Обувь",
+    "tools": "🛠 Инструменты & 3D",
+    "auto_toys": "🚗 Авто & Игрушки"
+  },
+  "brands": {
+    "title": "Популярные бренды"
+
+  }
+}
